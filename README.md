@@ -41,9 +41,9 @@ A local preflight utility that reports common release risks by category and file
 
 An offline-first sample app for organizing saved opportunities, with search, status filters, responsive summary cards, and local persistence.
 
-## Additional Independent Python Demos
+## Additional Python Portfolio Demos
 
-These AI-assisted, clean-room examples are maintained in separate repositories and use synthetic or fictional inputs. They are not releases of original D:/hp files, client deliveries, or production systems.
+These AI-assisted, clean-room examples are maintained in separate repositories and use synthetic or fictional inputs. They are separate portfolio demos; they do not represent client deliveries or production systems.
 
 ### [Safe Home Device API](https://github.com/ghayaaaaaaa/safe-home-device-api)
 **Python · Flask · API safety**
